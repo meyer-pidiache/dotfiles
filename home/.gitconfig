@@ -1,0 +1,16 @@
+[pretty]
+	history = "format:%C(yellow)%h%Creset%C(auto)%d%Creset %C(white)%s%Creset %C(cyan)· %an%Creset %C(dim white)(%ar)%Creset"
+	signed-history = "format:%C(yellow)%h%Creset%C(auto)%d%Creset %C(magenta)[%G?]%Creset %C(white)%s%Creset %C(cyan)· %an%Creset %C(dim white)<%ae> (%ar)%Creset"
+
+[alias]
+	# Logs
+	lg = log --graph --decorate --pretty=history
+	lga = log --all --graph --decorate --pretty=history
+	## Signature status and author email
+	lgs = log --pretty=signed-history
+	## Last commit with signature details and a summary of changed files
+	last = log -1 --show-signature --stat
+
+	st = status --short --branch
+	br = branch
+	sw = switch
