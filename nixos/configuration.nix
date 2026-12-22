@@ -51,6 +51,7 @@
   networking.networkmanager.enable = true;
   
   hardware.bluetooth.enable = true;
+  hardware.bluetooth.powerOnBoot = false;
 
   services.power-profiles-daemon.enable = true;
 
@@ -68,6 +69,16 @@
 
   # Set your time zone.
   time.timeZone = "America/Bogota";
+
+  fonts.packages = [
+    pkgs.inter
+    pkgs.nerd-fonts.jetbrains-mono
+  ];
+
+  fonts.fontconfig.defaultFonts = {
+    sansSerif = [ "Inter" ];
+    monospace = [ "JetBrainsMono Nerd Font Mono" ];
+  };
 
   # Configure network proxy if necessary
   # networking.proxy.default = "http://user:password@proxy:port/";
@@ -125,17 +136,26 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
+    aichat
     alacritty
     chromium
     codex
     curl
+    emacs31-nox
+    fd
     git
     gnupg
-    opencode
-    tmux
-    vim
     inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
+    keepassxc
+    libarchive
+    opencode
+    prismlauncher
+    ripgrep
+    tmux
+    vim
+    yazi
+    zoxide
   ];
 
   programs.gnupg.agent = {
