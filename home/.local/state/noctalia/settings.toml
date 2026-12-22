@@ -98,7 +98,7 @@ source = "wallpaper"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "luciole", "umbriel" ]
+    builtin_ids = [ "alacritty", "emacs", "luciole", "umbriel" ]
 
 [wallpaper]
 favorite = []

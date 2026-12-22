@@ -5,3 +5,6 @@ import = [
 
 [window]
 opacity = 0.88
+
+[colors]
+transparent_background_colors = true
