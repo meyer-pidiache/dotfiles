@@ -12,5 +12,6 @@
 	last = log -1 --show-signature --stat
 
 	st = status --short --branch
+	co = commit
 	br = branch
 	sw = switch
