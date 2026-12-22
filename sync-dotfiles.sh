@@ -45,6 +45,7 @@ done
 
 # Copy selected settings without app caches, user data, or generated palettes.
 config_files=(
+    aichat/config.yaml
     alacritty/alacritty.toml
     fish/config.fish
     kitty/kitty.conf

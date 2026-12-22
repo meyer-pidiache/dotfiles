@@ -1,0 +1,10 @@
+# see https://github.com/sigoden/aichat/blob/main/config.example.yaml
+
+model: omniroute:auto/best-fast
+clients:
+- type: openai-compatible
+  name: omniroute
+  api_base: https://omniroute.didaskalia.qzz.io/v1
+  models:
+  - name: auto
+  - name: auto/best-fast

@@ -152,6 +152,7 @@
     opencode
     prismlauncher
     ripgrep
+    tlrc
     tmux
     vim
     yazi
