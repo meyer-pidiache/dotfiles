@@ -1,0 +1,9 @@
+schema_version = 1
+
+[browser]
+directories_first = true
+group_by = "none"
+hidden_last = false
+show_preview = false
+sort_by = "modified"
+sort_descending = true
