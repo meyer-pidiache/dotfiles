@@ -1,0 +1,151 @@
+config_version = 20
+
+[audio]
+enable_overdrive = true
+
+[bar.default]
+end = [ "media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "session" ]
+position = "right"
+reserve_space = false
+show_on_workspace_switch = false
+smart_auto_hide = true
+start = [ "wallpaper", "workspaces" ]
+
+[battery]
+warning_threshold = 20
+
+[brightness]
+minimum_brightness = 0.009999999776482582
+
+[calendar]
+enabled = true
+
+    [calendar.account.personal_google]
+    type = "google"
+
+    [calendar.account.personal_google_2]
+    type = "google"
+
+    [calendar.account.personal_google_3]
+    type = "google"
+
+[hooks]
+started = """mode=\"$(noctalia msg theme-mode-get)\" || exit 1
+set -- \"$HOME/Pictures/Wallpapers/${mode}-novaskin-wallpaper-\"*.png
+if [ -f \"$1\" ]; then
+    noctalia msg wallpaper-set \"$1\"
+fi"""
+theme_mode_changed = """set -- \"$HOME/Pictures/Wallpapers/${NOCTALIA_THEME_MODE}-novaskin-wallpaper-\"*.png
+if [ -f \"$1\" ]; then
+    noctalia msg wallpaper-set \"$1\"
+fi"""
+
+[location]
+address = "Pisba, Boyacá"
+custom_schedule = true
+sunrise = "06:30"
+sunset = "18:00"
+
+[lockscreen]
+fingerprint = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[nightlight]
+enabled = true
+
+[shell]
+show_close_buttons = false
+
+    [shell.screenshot]
+    confirm_region = true
+    directory = "/home/meyer/Pictures/Screenshots"
+    region_modifier = "ctrl"
+    remember_last_region = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "auto"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "alacritty", "luciole", "umbriel" ]
+
+[wallpaper]
+favorite = []
+
+    [wallpaper.default]
+    path = "/home/meyer/Pictures/Wallpapers/dark-novaskin-wallpaper-elevated.png"
+
+    [wallpaper.last]
+    path = "/home/meyer/Pictures/Wallpapers/dark-novaskin-wallpaper-elevated.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/meyer/Pictures/Wallpapers/dark-novaskin-wallpaper-elevated.png"
+
+[widget.battery]
+show_label = false
+
+[widget.bluetooth]
+hide_when_adapter_off = true
+
+[widget.brightness]
+enabled = false
+
+[widget.clock.actions]
+right = "panel-toggle control-center"
+
+[widget.control-center]
+enabled = false
+
+[widget.launcher]
+enabled = false
+
+[widget.media]
+hide_when_no_media = true
+rotate_album_art = true
+
+[widget.network]
+show_label = false
+
+[widget.volume]
+show_label = false
