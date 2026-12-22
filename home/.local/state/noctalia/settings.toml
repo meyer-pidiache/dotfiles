@@ -5,7 +5,6 @@ enable_overdrive = true
 
 [bar.default]
 end = [ "media", "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "battery", "session" ]
-position = "right"
 reserve_space = false
 show_on_workspace_switch = false
 smart_auto_hide = true
@@ -114,13 +113,13 @@ wallpaper_scheme = "m3-content"
 favorite = []
 
     [wallpaper.default]
-    path = "/home/meyer/Pictures/Wallpapers/dark-novaskin-wallpaper-elevated.png"
+    path = "/home/meyer/Pictures/Wallpapers/light-novaskin-wallpaper-relaxing.png"
 
     [wallpaper.last]
-    path = "/home/meyer/Pictures/Wallpapers/dark-novaskin-wallpaper-elevated.png"
+    path = "/home/meyer/Pictures/Wallpapers/light-novaskin-wallpaper-relaxing.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/meyer/Pictures/Wallpapers/dark-novaskin-wallpaper-elevated.png"
+    path = "/home/meyer/Pictures/Wallpapers/light-novaskin-wallpaper-relaxing.png"
 
 [widget.battery]
 show_label = false
