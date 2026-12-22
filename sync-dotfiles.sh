@@ -38,7 +38,7 @@ copy_file() (
     printf 'Copied %s\n' "$2"
 )
 
-home_files=(.gitconfig .ssh/config .zshrc .p10k.zsh .tmux.conf .vimrc .nanorc)
+home_files=(.gitconfig .zshrc .p10k.zsh .tmux.conf .vimrc .nanorc)
 for file in "${home_files[@]}"; do
     copy_file "$HOME/$file" "home/$file"
 done
