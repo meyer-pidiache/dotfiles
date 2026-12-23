@@ -15,3 +15,5 @@
 	co = commit
 	br = branch
 	sw = switch
+[core]
+	editor = emacs
