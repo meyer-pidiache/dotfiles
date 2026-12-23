@@ -69,12 +69,11 @@
 
   services.displayManager.noctalia-greeter = {
     enable = true;
-  #   settings = {
-  #     cursor = 
-  #       theme = "Bibata-Modern-Ice";
-  #       size = 24;
-  #       path = pkgs.bibata-cursors;
-  #     };
+    settings.appearance = {
+      scheme = "Synced";
+      hide_logo = true;
+      scheme_selector_position = "hidden";
+    };
   };
 
   # Set your time zone.

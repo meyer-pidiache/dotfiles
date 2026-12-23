@@ -43,7 +43,6 @@ sunset = "18:00"
 fingerprint = false
 
 [lockscreen_widgets]
-enabled = false
 schema_version = 2
 widget_order = [ "lockscreen-login-box@eDP-1" ]
 
@@ -90,7 +89,7 @@ show_close_buttons = false
     [shell.screenshot]
     confirm_region = true
     directory = "/home/meyer/Pictures/Screenshots"
-    region_modifier = "ctrl"
+    region_modifier = "alt"
     remember_last_region = true
 
 [theme]
