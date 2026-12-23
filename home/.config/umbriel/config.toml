@@ -222,6 +222,9 @@ layout = "latam"
 # Remove an inherited binding (from defaults or an included file) without intercepting the key:
 # "Mod+Space" = "unbind"
 
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
+
 "Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "Shift+Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 
