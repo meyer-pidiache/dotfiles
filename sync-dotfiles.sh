@@ -78,4 +78,6 @@ if [[ -d "$nixos_dir" ]]; then
             copy_file "$source" "nixos/${source#"$nixos_dir/"}"
         done
     copy_file "$nixos_dir/flake.lock" nixos/flake.lock
+    # Copy only the public Gateway CA referenced by configuration.nix.
+    copy_file "$nixos_dir/certs/cloudflare-gateway-ca.pem" nixos/certs/cloudflare-gateway-ca.pem
 fi

@@ -95,7 +95,6 @@ builtin = "Noctalia"
 community_palette = "Oxocarbon"
 mode = "auto"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "emacs", "luciole", "umbriel" ]

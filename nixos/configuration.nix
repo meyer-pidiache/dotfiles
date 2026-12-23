@@ -47,11 +47,21 @@
 
   networking.hostName = "fep"; # Define your hostname.
 
+  nixpkgs.config.allowUnfreePackages = [ "cloudflare-warp" ];
+
+  services.cloudflare-warp.enable = true;
+
+  security.pki.certificateFiles = [
+    ./certs/cloudflare-gateway-ca.pem
+  ];
+
   # Configure network connections interactively with nmcli or nmtui.
   networking.networkmanager.enable = true;
   
   hardware.bluetooth.enable = true;
   hardware.bluetooth.powerOnBoot = false;
+
+  services.gnome.gnome-keyring.enable = true;
 
   services.power-profiles-daemon.enable = true;
 
@@ -126,12 +136,40 @@
   #   ];
   };
 
+  services.bootvine.enable = true;
+
   programs.umbriel.enable = true;  
  
   programs.fish.enable = true;
   users.users.meyer.shell = pkgs.fish;
 
   programs.firefox.enable = true;
+
+  programs.firefox.policies = {
+    DNSOverHTTPS = {
+      Enabled = false;
+      Locked = true;
+    };
+  
+    Certificates.Install = [
+      "${./certs/cloudflare-gateway-ca.pem}"
+    ];
+  };
+
+  programs.chromium = {
+    enable = true;
+  
+    extraOpts = {
+      DnsOverHttpsMode = "off";
+  
+      CACertificates = [
+        (builtins.replaceStrings
+          [ "-----BEGIN CERTIFICATE-----" "-----END CERTIFICATE-----" "\r" "\n" ]
+          [ "" "" "" "" ]
+          (builtins.readFile ./certs/cloudflare-gateway-ca.pem))
+      ];
+    };
+  };
 
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
@@ -154,6 +192,7 @@
     ripgrep
     tlrc
     tmux
+    typst
     vim
     yazi
     zoxide
