@@ -19,6 +19,9 @@ minimum_brightness = 0.009999999776482582
 [calendar]
 enabled = true
 
+    [calendar.account.personal_google]
+    type = "google"
+
 [hooks]
 started = """mode=\"$(noctalia msg theme-mode-get)\" || exit 1
 set -- \"$HOME/Pictures/Wallpapers/${mode}-novaskin-wallpaper-\"*.png
