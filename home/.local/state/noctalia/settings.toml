@@ -84,6 +84,7 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 enabled = true
 
 [shell]
+avatar_path = "/home/meyer/Pictures/Wallpapers/Frailejon-Ernesto-Perez.webp"
 show_close_buttons = false
 
     [shell.screenshot]
